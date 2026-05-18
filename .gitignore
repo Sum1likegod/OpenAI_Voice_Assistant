@@ -1,0 +1,19 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Environments (if you use a virtual env)
+.venv/
+venv/
+env/
+.env/
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+.env
+# My local Excel test files (optional - if you don't want your data online)
+# *.xlsx.env
